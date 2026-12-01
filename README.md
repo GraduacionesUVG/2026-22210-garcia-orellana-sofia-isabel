@@ -154,8 +154,6 @@ El video demostrativo está en [`/demo/demo.mp4`](demo/demo.mp4). Dura 4:54 y re
 | Informe final | [`/docs/informe_final.pdf`](docs/informe_final.pdf) |
 | Consentimiento de uso de foto y video firmado | [`/docs/consentimiento_firmado.pdf`](docs/consentimiento_firmado.pdf) |
 
-> **Nota sobre el informe final.** Al informe aún le falta la firma de un evaluador. Este archivo se actualizará en cuanto se tenga la versión con todas las firmas.
-
 ## Autora
 
 - Sofía Isabel García Orellana - 22210
